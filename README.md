@@ -35,59 +35,11 @@ A central application is identifying potential undervalued prospects whose movem
 
 Raw NFL datasets, cleaned datasets, and intermediate analysis data are not included in this repository.
 
-## Environment Setup
-
-This project uses Python 3.12 and [`uv`](https://docs.astral.sh/uv/) for dependency management.
-
-### 1. Clone the repository
-
-```bash
-git clone <repository-url>
-cd Big-Data-Bowl-2027
-```
-
-### 2. Install dependencies
-
-```bash
-uv sync
-```
-
-### 3. Activate the environment
-
-```bash
-source .venv/bin/activate
-```
-
-### 4. Launch Jupyter
-
-```bash
-uv run jupyter lab
-```
-
-The project dependencies and exact package versions are maintained in `pyproject.toml` and `uv.lock`.
-
-## Reproducing the Analysis
-
-The NFL datasets required to run the notebooks are not distributed with this repository. Users must obtain the appropriate datasets and place them in the expected local data directories.
-
-The project uses shared schemas in `utils/schema.py` and centralized directory definitions in `utils/paths.py` to manage data access across notebooks.
-
-### R Markdown Figures
-
-The top-five player comparison tables are generated using R Markdown. Reproducing these figures requires:
-
-- R
-- The R packages `rmarkdown`, `tidyverse`, `gt`, and `nflreadr`
-- [Pandoc](https://pandoc.org/)
-
-On macOS, Pandoc can be installed with:
-
-```bash
-brew install pandoc
-```
-
-The comparison-table CSV inputs are maintained in `05_WR_Separation_Analysis/Analysis/`.
 
 ## Author
 
-NFL Big Data Bowl 2027 submission project.
+Ryan Butcher ([LinkedIn](https://www.linkedin.com/in/ryanbutcher11/))
+
+## Kaggle Competition
+
+[NFL Big Data Bowl 2027](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027)
