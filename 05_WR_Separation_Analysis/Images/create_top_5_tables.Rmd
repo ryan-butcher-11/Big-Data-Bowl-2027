@@ -274,7 +274,8 @@ decel_table <- decel_df %>%
     footnote = paste(
       "Rank Difference = NGS Athleticism Rank - Deceleration Rank.",
       "Positive values indicate the deceleration metric ranks a player",
-      "higher than NGS; negative values indicate a lower ranking."
+      "higher (more elite) than NGS; negative values indicate a lower ranking.",
+      "There were 106 WRs in our rookie cohort."
     ),
     locations = cells_column_labels(columns = `Rank Difference`)
   )
@@ -552,7 +553,8 @@ accel_table <- accel_df %>%
     footnote = paste(
       "Rank Difference = NGS Athleticism Rank - Acceleration Rank.",
       "Positive values indicate the acceleration metric ranks a player",
-      "higher than NGS; negative values indicate a lower ranking."
+      "higher (more elite) than NGS; negative values indicate a lower ranking.",
+      "There were 106 WRs in our rookie cohort."
     ),
     locations = cells_column_labels(columns = `Rank Difference`)
   )
